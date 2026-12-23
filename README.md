@@ -6,7 +6,7 @@
 
 我在 GitHub 用 **cclank**，做 AI Agent 开源工具，也写调试记录。看一次真实请求，通常比猜十次提示词更有用。
 
-[Agent 实战笔记](https://lanshuagent.com/agent/) · [个人站](https://lanshuagent.com/) · [X @lanshu](https://x.com/lanshu)
+[岚叔的 Agent 工程实验室](https://lanshuagent.com/agent/) · [实验代码与文章](https://github.com/cclank/agent-lab) · [个人站](https://lanshuagent.com/) · [X @lanshu](https://x.com/lanshu)
 
 | 想弄清的问题 | 实测记录 | 配套代码与文档 |
 | --- | --- | --- |
