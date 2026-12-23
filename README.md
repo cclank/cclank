@@ -2,6 +2,19 @@
   <img src="./assets/generated/galaxy-header.svg" width="850" alt="Galaxy Header"/>
 </div>
 
+## 岚叔 · Lanshu
+
+我在 GitHub 用 **cclank**，做 AI Agent 开源工具，也写调试记录。看一次真实请求，通常比猜十次提示词更有用。
+
+[Agent 实战笔记](https://lanshuagent.com/agent/) · [个人站](https://lanshuagent.com/) · [X @lanshu](https://x.com/lanshu)
+
+| 想弄清的问题 | 实测记录 | 配套代码与文档 |
+| --- | --- | --- |
+| 一句 hi 为什么带上三万多字符？ | [OpenClaw 首轮请求](https://lanshuagent.com/essays/x-2026642519476547588/) | [ModelBox 本地实验](https://github.com/cclank/modelbox/blob/main/examples/context-probe.mjs) |
+| Hermes 为什么读了项目里的 AGENTS.md？ | [两次会话的区别](https://lanshuagent.com/essays/x-2044235018567069697/) | [Hermes Wiki · 提示词组装](https://github.com/cclank/Hermes-Wiki/blob/master/concepts/agent-loop-and-prompt-assembly.md) |
+| 怎样让 Agent 读取我的 RSS？ | [OPML 实作](https://lanshuagent.com/essays/x-2059634551157350600/) | [自定义订阅示例](https://github.com/cclank/news-aggregator-skill/blob/main/user_sources.opml.example) |
+| 编程助手的记忆怎么备份？ | [设计取舍](https://lanshuagent.com/essays/x-2069718995130023936/) | [everos-memory-archive](https://github.com/cclank/everos-memory-archive) |
+
 <br/>
 
 <div align="center">
