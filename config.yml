@@ -1,17 +1,17 @@
 username: cclank
 
 profile:
-  name: "cclank"
-  tagline: "AI Tooling, Media Workflows & Visual Systems"
+  name: "Lanshu"
+  tagline: "AI Agents, Open Source & Media Workflows"
   company: "Independent"
   location: "United States"
   bio: |
     Building practical Codex skills, verifiable media workflows, and open-source tools for developer ecosystems.
-    Current focus: AI presenter production, article-to-video pipelines, plugin discovery, and visual explanation.
+    Writing hands-on notes on agent context, tool use, and model routing with ModelBox, OpenClaw, and Hermes.
   philosophy: '"Build the useful version first, then make it sharper."'
 
 social:
-  website: "https://github.com/cclank"
+  website: "https://lanshuagent.com/"
 
 galaxy_arms:
   - name: "Media Workflows"
